@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Node / Frontend
+node_modules/
+dist/
+coverage/
+.npm/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Java / Spring Boot
+target/
+.out/
+.gradle/
+build/
+.mvn/wrapper/maven-wrapper.jar
+
+# Generated
+*.tmp
+*.swp
+
+# Project-specific (per request) — ignore planning and documentation until later
+commit-plans/
+daily-plans/
+docs/
+release/
+sprints/
